@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updated": "2026-12-28T15:00",
+ "version": 3,
+ "updated": "2026-12-28T16:00",
  "sources": [
   {
    "title": {
@@ -15,6 +15,13 @@
     "en": "UK government (GOV.UK) – visa national list (Appendix Visitor, 5 Mar 2026) and ETA requirement"
    },
    "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list"
+  },
+  {
+   "title": {
+    "de": "US-Präsidialproklamation 10998 (Federal Register, 19.12.2025), gültig ab 01.01.2026",
+    "en": "US Presidential Proclamation 10998 (Federal Register, 19 Dec 2025), effective 1 Jan 2026"
+   },
+   "url": "https://www.federalregister.gov/documents/2025/12/19/2025-23570/restricting-and-limiting-the-entry-of-foreign-nationals-to-protect-the-security-of-the-united-states"
   }
  ],
  "entries": [
@@ -1581,6 +1588,396 @@
     "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
     "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
    }
+  },
+  {
+   "passport": "AF",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "MM",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "TD",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "CG",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "GQ",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "ER",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "HT",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "IR",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "LY",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "SO",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "SD",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "YE",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "BF",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "LA",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "ML",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "NE",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "SL",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "SS",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "SY",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "PS",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Einreise in die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Entry to the US is currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "BI",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "CU",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "TG",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "VE",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "AO",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "AG",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "BJ",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "CI",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "DM",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "GA",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "GM",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "MW",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "MR",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "NG",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "SN",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "TZ",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "TO",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "ZM",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
+  },
+  {
+   "passport": "ZW",
+   "destination": "US",
+   "requirement": "no admission",
+   "note": {
+    "de": "Touristen-, Geschäfts- und Studentenvisa (B, F, M, J) für die USA derzeit ausgesetzt (Proklamation 10998, seit 01.01.2026). Ausnahmen u. a. für vor 2026 ausgestellte gültige Visa und Doppelstaatler mit einem anderen Pass.",
+    "en": "Tourist, business and student visas (B, F, M, J) for the US are currently suspended (Proclamation 10998, since 1 Jan 2026). Exceptions include valid visas issued before 2026 and dual nationals travelling on another passport."
+   },
+   "source": 2
   }
  ]
 }
