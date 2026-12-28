@@ -1,6 +1,6 @@
 {
- "version": 6,
- "updated": "2026-12-28T18:00",
+ "version": 7,
+ "updated": "2026-12-28T18:30",
  "sources": [
   {
    "title": {
@@ -2655,6 +2655,31 @@
      "en": "Royal Malaysian Customs"
     },
     "url": "https://www.customs.gov.my/en/individu/pengembara/travelers-guide"
+   }
+  },
+  "TH": {
+   "alcohol": {
+    "de": "Höchstens 1 l",
+    "en": "No more than 1 l"
+   },
+   "tobacco": {
+    "de": "Höchstens 200 Zigaretten oder 250 g Tabak (alle Sorten zusammen)",
+    "en": "No more than 200 cigarettes or 250 g tobacco (all types combined)"
+   },
+   "goods": {
+    "de": "Persönliche Sachen bis insgesamt 20.000 Baht",
+    "en": "Personal belongings up to 20,000 baht in total"
+   },
+   "note": {
+    "de": "Mengen über der Freigrenze müssen in die Zollbox gelegt werden, sonst droht eine Strafverfolgung.",
+    "en": "Amounts above the allowance must be put in the customs box, otherwise you may be prosecuted."
+   },
+   "source": {
+    "title": {
+     "de": "Thailändische Zollbehörde (Customs Department)",
+     "en": "Thai Customs Department"
+    },
+    "url": "https://apps.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&ini_menu=menu_pbc&lang=en&left_menu=menu_pbc_02_01&left_menu=menu_pbc_02_02&root_left_menu=menu_pbc_02&root_left_menu=menu_pbc_02&vdi=151f31333d4f515b4f"
    }
   }
  }
