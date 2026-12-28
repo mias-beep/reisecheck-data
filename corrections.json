@@ -1,6 +1,6 @@
 {
- "version": 1,
- "updated": "2026-12-28",
+ "version": 2,
+ "updated": "2026-12-28T15:00",
  "sources": [
   {
    "title": {
@@ -8,43 +8,57 @@
     "en": "Thai Ministry of Foreign Affairs – visa exemptions, effective 15 Sep 2026"
    },
    "url": "https://image.mfa.go.th/mfa/0/GuK2XatnjK/ข่าว_ปชสพ_จาก_FB/26-08-69/VISA_Exemption_and_VoA_2026.pdf"
+  },
+  {
+   "title": {
+    "de": "Britische Regierung (GOV.UK) – Visa-Liste (Appendix Visitor, Stand 05.03.2026) und ETA-Pflicht",
+    "en": "UK government (GOV.UK) – visa national list (Appendix Visitor, 5 Mar 2026) and ETA requirement"
+   },
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list"
   }
  ],
  "entries": [
   {
    "passport": "AD",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "AE",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "AL",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "AM",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "AT",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "AU",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "AZ",
    "destination": "TH",
    "requirement": "visa on arrival",
+   "source": 0,
    "note": {
     "de": "Visa on Arrival an ausgewiesenen Kontrollstellen, Gebühr 2.000 Baht.",
     "en": "Visa on arrival at designated checkpoints, fee 2,000 THB."
@@ -53,37 +67,44 @@
   {
    "passport": "BE",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "BG",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "BH",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "BN",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "BO",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "BT",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "BY",
    "destination": "TH",
    "requirement": "visa on arrival",
+   "source": 0,
    "note": {
     "de": "Visa on Arrival an ausgewiesenen Kontrollstellen, Gebühr 2.000 Baht.",
     "en": "Visa on arrival at designated checkpoints, fee 2,000 THB."
@@ -92,247 +113,296 @@
   {
    "passport": "CA",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "CH",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "CN",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "CO",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "CR",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "CU",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "CY",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "CZ",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "DE",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "DK",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "DM",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "DO",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "EC",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "EE",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "ES",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "ET",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "FI",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "FJ",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "FR",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "GB",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "GE",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "GR",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "GT",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "HK",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "HR",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "HU",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "ID",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "IE",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "IL",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "IN",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "IS",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "IT",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "JM",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "JO",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "JP",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "KG",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "KH",
    "destination": "TH",
-   "requirement": "14"
+   "requirement": "14",
+   "source": 0
   },
   {
    "passport": "KR",
    "destination": "TH",
-   "requirement": "90"
+   "requirement": "90",
+   "source": 0
   },
   {
    "passport": "KW",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "KZ",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "LA",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "LI",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "LK",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "LT",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "LU",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "LV",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "MA",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "MC",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "MM",
    "destination": "TH",
    "requirement": "14",
+   "source": 0,
    "note": {
     "de": "Nur bei Einreise über internationale Flughäfen.",
     "en": "Only when entering via international airports."
@@ -341,117 +411,140 @@
   {
    "passport": "MN",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "MO",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "MT",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "MU",
    "destination": "TH",
-   "requirement": "15"
+   "requirement": "15",
+   "source": 0
   },
   {
    "passport": "MV",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "MX",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "MY",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "NA",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "NL",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "NO",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "NR",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "NZ",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "OM",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "PA",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "PE",
    "destination": "TH",
-   "requirement": "90"
+   "requirement": "90",
+   "source": 0
   },
   {
    "passport": "PG",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "PH",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "PL",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "PT",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "PY",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "QA",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "RO",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "RS",
    "destination": "TH",
    "requirement": "visa on arrival",
+   "source": 0,
    "note": {
     "de": "Visa on Arrival an ausgewiesenen Kontrollstellen, Gebühr 2.000 Baht.",
     "en": "Visa on arrival at designated checkpoints, fee 2,000 THB."
@@ -460,152 +553,182 @@
   {
    "passport": "RU",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "SA",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "SC",
    "destination": "TH",
-   "requirement": "15"
+   "requirement": "15",
+   "source": 0
   },
   {
    "passport": "SE",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "SG",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "SI",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "SK",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "SM",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "SV",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "TN",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "TO",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "TR",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "TT",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "TW",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "UA",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "US",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "UY",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "UZ",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "VE",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "VN",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "VU",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "XK",
    "destination": "TH",
-   "requirement": "visa required"
+   "requirement": "visa required",
+   "source": 0
   },
   {
    "passport": "ZA",
    "destination": "TH",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "TH",
    "destination": "GE",
-   "requirement": "365"
+   "requirement": "365",
+   "source": 0
   },
   {
    "passport": "TH",
    "destination": "KG",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "TH",
    "destination": "OM",
-   "requirement": "14"
+   "requirement": "14",
+   "source": 0
   },
   {
    "passport": "TH",
    "destination": "FJ",
-   "requirement": "visa on arrival"
+   "requirement": "visa on arrival",
+   "source": 0
   },
   {
    "passport": "TH",
    "destination": "MV",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "TH",
    "destination": "SC",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "TH",
    "destination": "MM",
    "requirement": "14",
+   "source": 0,
    "note": {
     "de": "Nur bei Einreise über internationale Flughäfen.",
     "en": "Only when entering via international airports."
@@ -614,17 +737,850 @@
   {
    "passport": "TH",
    "destination": "TL",
-   "requirement": "30"
+   "requirement": "30",
+   "source": 0
   },
   {
    "passport": "TH",
    "destination": "PE",
-   "requirement": "90"
+   "requirement": "90",
+   "source": 0
   },
   {
    "passport": "TH",
    "destination": "KR",
-   "requirement": "90"
+   "requirement": "90",
+   "source": 0
+  },
+  {
+   "passport": "AD",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "AE",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "AG",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "AR",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "AT",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "AU",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "BB",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "BE",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "BG",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "BH",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "BN",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "BR",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "BS",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "BZ",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "CA",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "CH",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "CL",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "CR",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "CY",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "CZ",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "DE",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "DK",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "EE",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "ES",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "FI",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "FM",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "FR",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "GD",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "GR",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "GT",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "GY",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "HK",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "HR",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "HU",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "IL",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "IS",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "IT",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "JP",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "KI",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "KN",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "KR",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "KW",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "LI",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "LT",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "LU",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "LV",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "MC",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "MH",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "MO",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "MT",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "MU",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "MV",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "MX",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "MY",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "NL",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "NO",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "NZ",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "OM",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "PA",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "PE",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "PG",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "PL",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "PT",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "PW",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "PY",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "QA",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "RO",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "SA",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "SB",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "SC",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "SE",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "SG",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "SI",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "SK",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "SM",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "TO",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "TV",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "TW",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "US",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "UY",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "VA",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "VC",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
+  },
+  {
+   "passport": "WS",
+   "destination": "GB",
+   "requirement": "eta",
+   "source": 1,
+   "note": {
+    "de": "Elektronische Reisegenehmigung (ETA) vorab online beantragen, Pflicht seit 2026.",
+    "en": "Apply online for an Electronic Travel Authorisation (ETA) before travel, required since 2026."
+   }
   }
  ]
 }

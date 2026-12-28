@@ -5,8 +5,8 @@ Die App lädt `corrections.json` beim Start und nutzt die neueste Fassung, ohne 
 
 ## Format
 
-- `updated`: Datum der Fassung (`JJJJ-MM-TT`). **Bei jeder Änderung erhöhen**, sonst übernimmt die App sie nicht.
+- `updated`: Datum der Fassung (`JJJJ-MM-TT` oder `JJJJ-MM-TTThh:mm`). **Bei jeder Änderung erhöhen**, sonst übernimmt die App sie nicht.
 - `sources`: Quellen der Korrekturen.
 - `entries`: eine Zeile je Kombination aus Pass (`passport`) und Reiseziel (`destination`) als ISO-Ländercode.
   `requirement` ist eine Zahl (visafreie Tage) oder `visa free`, `visa on arrival`, `e-visa`, `eta`, `visa required`, `no admission`.
-  Optional: `note` mit `de` und `en`.
+  Optional: `note` mit `de` und `en`, `source` = Index in `sources`.
