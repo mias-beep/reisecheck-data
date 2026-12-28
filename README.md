@@ -15,3 +15,8 @@ Die App lädt `corrections.json` beim Start und nutzt die neueste Fassung, ohne 
 
 `portals` ordnet einem Reiseland (ISO-Code) die Adresse seines **offiziellen** E-Visum- bzw. ETA-Portals zu.
 Nur staatliche Adressen eintragen (z. B. `.gov.xx`, `.go.xx`, `.gouv.xx`, Außenministerium) – keine Vermittlerseiten.
+
+## Freimengen
+
+`allowances` enthält je Reiseland (ISO-Code) die Freimengen bei der Einreise: `alcohol`, `tobacco`, `goods`, `cash`, `age`, `note` (jeweils `de`/`en`) und `source` (Titel + URL).
+Nur Werte von offiziellen Seiten der Zollbehörden eintragen. Fehlende Angaben weglassen statt schätzen.

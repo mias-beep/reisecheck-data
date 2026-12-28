@@ -1,6 +1,6 @@
 {
- "version": 5,
- "updated": "2026-12-28T17:30",
+ "version": 6,
+ "updated": "2026-12-28T18:00",
  "sources": [
   {
    "title": {
@@ -2042,5 +2042,620 @@
   "PG": "https://icsa.gov.pg",
   "SV": "https://www.migracion.gob.sv",
   "ZA": "https://www.dha.gov.za"
+ },
+ "allowances": {
+  "FR": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "ES": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "IT": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "DE": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "GR": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "AT": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "PT": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "NL": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "PL": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "HR": {
+   "alcohol": {
+    "de": "1 l Spirituosen (über 22 %) oder 2 l Likör-/Schaumwein, dazu 4 l Wein und 16 l Bier",
+    "en": "1 l spirits (over 22%) or 2 l fortified/sparkling wine, plus 4 l wine and 16 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak (manche Länder weniger)",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco (lower in some countries)"
+   },
+   "goods": {
+    "de": "Andere Waren bis 430 € (Flug- und Seereisen)",
+    "en": "Other goods up to €430 (air and sea travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 € anmelden",
+    "en": "Declare €10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt bei Einreise aus Ländern außerhalb der EU.",
+    "en": "Applies when arriving from outside the EU."
+   },
+   "source": {
+    "title": {
+     "de": "Europäische Union – Your Europe",
+     "en": "European Union – Your Europe"
+    },
+    "url": "https://europa.eu/youreurope/citizens/travel/carry/alcohol-tobacco-cash/index_en.htm"
+   }
+  },
+  "GB": {
+   "alcohol": {
+    "de": "42 l Bier/Cider, 18 l Wein sowie 4 l Spirituosen über 22 % oder 9 l Getränke bis 22 %",
+    "en": "42 l beer/cider, 18 l wine and 4 l spirits over 22% or 9 l drinks up to 22%"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 100 Zigarillos oder 50 Zigarren oder 250 g Tabak oder 200 Tabaksticks",
+    "en": "200 cigarettes or 100 cigarillos or 50 cigars or 250 g tobacco or 200 heated tobacco sticks"
+   },
+   "goods": {
+    "de": "Andere Waren bis 390 £",
+    "en": "Other goods up to £390"
+   },
+   "cash": {
+    "de": "Ab 10.000 £ anmelden",
+    "en": "Declare £10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol und Tabak erst ab 17 Jahren",
+    "en": "Alcohol and tobacco only from age 17"
+   },
+   "note": {
+    "de": "Gilt für Großbritannien (England, Schottland, Wales).",
+    "en": "Applies to Great Britain (England, Scotland, Wales)."
+   },
+   "source": {
+    "title": {
+     "de": "GOV.UK – Waren für den persönlichen Bedarf",
+     "en": "GOV.UK – bringing goods into the UK"
+    },
+    "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain"
+   }
+  },
+  "US": {
+   "cash": {
+    "de": "Mehr als 10.000 US$ anmelden",
+    "en": "Declare more than US$10,000"
+   },
+   "note": {
+    "de": "Freimengen für Alkohol, Tabak und Geschenke von Besuchern nennt die offizielle Seite nicht.",
+    "en": "The official page does not state visitor allowances for alcohol, tobacco and gifts."
+   },
+   "source": {
+    "title": {
+     "de": "U.S. Customs and Border Protection",
+     "en": "U.S. Customs and Border Protection"
+    },
+    "url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments"
+   }
+  },
+  "CA": {
+   "alcohol": {
+    "de": "1,5 l Wein oder 1,14 l Spirituosen oder 8,5 l Bier",
+    "en": "1.5 l wine or 1.14 l spirits or 8.5 l beer"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 50 Zigarren oder 200 g Tabak oder 200 Tabaksticks",
+    "en": "200 cigarettes or 50 cigars or 200 g tobacco or 200 tobacco sticks"
+   },
+   "goods": {
+    "de": "Geschenke bis 60 CAD pro Geschenk zollfrei (nicht Alkohol/Tabak)",
+    "en": "Gifts up to CAD 60 each duty-free (not alcohol/tobacco)"
+   },
+   "cash": {
+    "de": "Ab 10.000 CAD anmelden",
+    "en": "Declare CAD 10,000 or more"
+   },
+   "age": {
+    "de": "Alkohol ab 18 bzw. 19 Jahren (je nach Provinz), Tabak ab 18",
+    "en": "Alcohol from 18 or 19 (depending on province), tobacco from 18"
+   },
+   "source": {
+    "title": {
+     "de": "Canada Border Services Agency",
+     "en": "Canada Border Services Agency"
+    },
+    "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/bring-apporter-eng.html"
+   }
+  },
+  "MX": {
+   "alcohol": {
+    "de": "3 l Spirituosen und 6 l Wein",
+    "en": "3 l spirits and 6 l wine"
+   },
+   "tobacco": {
+    "de": "20 Schachteln Zigaretten oder 25 Zigarren oder 200 g Tabak",
+    "en": "20 packs of cigarettes or 25 cigars or 200 g tobacco"
+   },
+   "goods": {
+    "de": "Andere Waren bis 500 US$ (mit Rechnung)",
+    "en": "Other goods up to US$500 (with receipt)"
+   },
+   "cash": {
+    "de": "Mehr als 10.000 US$ anmelden",
+    "en": "Declare more than US$10,000"
+   },
+   "age": {
+    "de": "Alkohol und Tabak ab 18 Jahren",
+    "en": "Alcohol and tobacco from age 18"
+   },
+   "source": {
+    "title": {
+     "de": "Agencia Nacional de Aduanas de México",
+     "en": "Agencia Nacional de Aduanas de México"
+    },
+    "url": "https://www.anam.gob.mx/equipaje-y-franquicia/"
+   }
+  },
+  "JP": {
+   "alcohol": {
+    "de": "3 Flaschen (je ca. 760 ml)",
+    "en": "3 bottles (approx. 760 ml each)"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 50 Zigarren oder 250 g Tabak; Tabakerhitzer: 10 Packungen",
+    "en": "200 cigarettes or 50 cigars or 250 g tobacco; heated tobacco: 10 packs"
+   },
+   "goods": {
+    "de": "Andere Waren bis 200.000 Yen; Parfüm 2 Unzen",
+    "en": "Other goods up to ¥200,000; perfume 2 oz"
+   },
+   "cash": {
+    "de": "Mehr als 1 Mio. Yen anmelden",
+    "en": "Declare more than ¥1 million"
+   },
+   "source": {
+    "title": {
+     "de": "Japan Customs",
+     "en": "Japan Customs"
+    },
+    "url": "https://www.customs.go.jp/english/summary/passenger.htm"
+   }
+  },
+  "KR": {
+   "alcohol": {
+    "de": "1 Flasche, max. 1 l und max. 400 US$",
+    "en": "1 bottle, max. 1 l and max. US$400"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten",
+    "en": "200 cigarettes"
+   },
+   "goods": {
+    "de": "Andere Waren bis 600 US$",
+    "en": "Other goods up to US$600"
+   },
+   "cash": {
+    "de": "Mehr als 10.000 US$ anmelden",
+    "en": "Declare more than US$10,000"
+   },
+   "age": {
+    "de": "Unter 19 Jahren keine bzw. eingeschränkte Freimengen für Alkohol und Tabak",
+    "en": "Under 19: restricted alcohol and tobacco allowances"
+   },
+   "source": {
+    "title": {
+     "de": "Korea Customs Service",
+     "en": "Korea Customs Service"
+    },
+    "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?mi=8028&cntntsId=2716"
+   }
+  },
+  "SG": {
+   "alcohol": {
+    "de": "Z. B. 1 l Spirituosen + 1 l Wein (weitere Kombinationen möglich); nur nach mind. 2 Tagen im Ausland und nicht bei Einreise aus Malaysia",
+    "en": "E.g. 1 l spirits + 1 l wine (other combinations possible); only after at least 2 days abroad and not when arriving from Malaysia"
+   },
+   "tobacco": {
+    "de": "Keine Freimenge – Zigaretten und Tabak sind immer zu verzollen",
+    "en": "No allowance – cigarettes and tobacco are always taxed"
+   },
+   "goods": {
+    "de": "Steuerfrei bis 500 S$ (nach mind. 2 Tagen im Ausland), sonst bis 100 S$",
+    "en": "GST relief up to S$500 (after at least 2 days abroad), otherwise S$100"
+   },
+   "age": {
+    "de": "Alkohol ab 18 Jahren",
+    "en": "Alcohol from age 18"
+   },
+   "source": {
+    "title": {
+     "de": "Singapore Customs",
+     "en": "Singapore Customs"
+    },
+    "url": "https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/"
+   }
+  },
+  "ID": {
+   "alcohol": {
+    "de": "1 l",
+    "en": "1 l"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 25 Zigarren oder 100 g Tabak",
+    "en": "200 cigarettes or 25 cigars or 100 g tobacco"
+   },
+   "goods": {
+    "de": "Andere Waren bis 500 US$ pro Person",
+    "en": "Other goods up to US$500 per person"
+   },
+   "age": {
+    "de": "Alkohol ab 21 Jahren",
+    "en": "Alcohol from age 21"
+   },
+   "source": {
+    "title": {
+     "de": "Bea Cukai Indonesia",
+     "en": "Indonesian Customs (Bea Cukai)"
+    },
+    "url": "https://www.beacukai.go.id/barang-penumpang"
+   }
+  },
+  "EG": {
+   "alcohol": {
+    "de": "1 l Spirituosen",
+    "en": "1 l spirits"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 25 Zigarren oder 200 g Tabak",
+    "en": "200 cigarettes or 25 cigars or 200 g tobacco"
+   },
+   "goods": {
+    "de": "Neue Waren bis 15.000 EGP",
+    "en": "New goods up to EGP 15,000"
+   },
+   "note": {
+    "de": "Zusätzlich Einkäufe im Duty-free-Shop innerhalb von 48 Stunden nach Ankunft bis 200 US$.",
+    "en": "Additionally, duty-free shop purchases within 48 hours of arrival up to US$200."
+   },
+   "source": {
+    "title": {
+     "de": "Ägyptische Zollbehörde",
+     "en": "Egyptian Customs Authority"
+    },
+    "url": "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1"
+   }
+  },
+  "AE": {
+   "alcohol": {
+    "de": "4 l oder 2 Kartons Bier (je 24 Dosen à 355 ml)",
+    "en": "4 l or 2 cartons of beer (24 cans of 355 ml each)"
+   },
+   "tobacco": {
+    "de": "200 Zigaretten oder 50 Zigarren oder 500 g Tabak",
+    "en": "200 cigarettes or 50 cigars or 500 g tobacco"
+   },
+   "goods": {
+    "de": "Geschenke, Parfüm und Gepäck bis 3.000 AED",
+    "en": "Gifts, perfume and luggage up to AED 3,000"
+   },
+   "cash": {
+    "de": "Mehr als 60.000 AED anmelden",
+    "en": "Declare more than AED 60,000"
+   },
+   "source": {
+    "title": {
+     "de": "Offizielles Portal der VAE (u.ae)",
+     "en": "Official UAE portal (u.ae)"
+    },
+    "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance"
+   }
+  },
+  "MY": {
+   "alcohol": {
+    "de": "1 l insgesamt",
+    "en": "1 l in total"
+   },
+   "goods": {
+    "de": "Andere Waren bis 1.000 RM (bei Flugreisen)",
+    "en": "Other goods up to RM1,000 (air travel)"
+   },
+   "cash": {
+    "de": "Ab 10.000 US$ anmelden",
+    "en": "Declare US$10,000 or more"
+   },
+   "source": {
+    "title": {
+     "de": "Königlich Malaysische Zollbehörde",
+     "en": "Royal Malaysian Customs"
+    },
+    "url": "https://www.customs.gov.my/en/individu/pengembara/travelers-guide"
+   }
+  }
  }
 }
