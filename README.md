@@ -1,0 +1,12 @@
+# ReiseCheck – Visa-Korrekturen
+
+Diese Datei enthält Korrekturen zur Visa-Tabelle der App **ReiseCheck**, wenn ein Land seine Einreiseregeln geändert hat.
+Die App lädt `corrections.json` beim Start und nutzt die neueste Fassung, ohne dass ein App-Update nötig ist.
+
+## Format
+
+- `updated`: Datum der Fassung (`JJJJ-MM-TT`). **Bei jeder Änderung erhöhen**, sonst übernimmt die App sie nicht.
+- `sources`: Quellen der Korrekturen.
+- `entries`: eine Zeile je Kombination aus Pass (`passport`) und Reiseziel (`destination`) als ISO-Ländercode.
+  `requirement` ist eine Zahl (visafreie Tage) oder `visa free`, `visa on arrival`, `e-visa`, `eta`, `visa required`, `no admission`.
+  Optional: `note` mit `de` und `en`.
