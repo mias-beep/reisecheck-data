@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updated": "2026-12-28T17:00",
+ "version": 5,
+ "updated": "2026-12-28T17:30",
  "sources": [
   {
    "title": {
@@ -2027,6 +2027,20 @@
   "UZ": "https://e-visa.gov.uz",
   "VN": "https://evisa.gov.vn",
   "ZM": "https://eservices.zambiaimmigration.gov.zm",
-  "ZW": "https://www.evisa.gov.zw"
+  "ZW": "https://www.evisa.gov.zw",
+  "AG": "https://evisa.gov.ag",
+  "BJ": "https://service-public.bj",
+  "BO": "https://cancilleria.gob.bo",
+  "BR": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos",
+  "BS": "https://www.bahamas.gov.bs",
+  "CL": "https://www.minrel.gob.cl",
+  "EC": "https://www.cancilleria.gob.ec",
+  "GH": "https://gis.gov.gh",
+  "IR": "https://evisa.mfa.ir",
+  "KR": "https://www.k-eta.go.kr",
+  "MX": "https://www.inm.gob.mx",
+  "PG": "https://icsa.gov.pg",
+  "SV": "https://www.migracion.gob.sv",
+  "ZA": "https://www.dha.gov.za"
  }
 }
