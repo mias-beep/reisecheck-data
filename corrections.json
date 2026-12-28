@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updated": "2026-12-28T16:00",
+ "version": 4,
+ "updated": "2026-12-28T17:00",
  "sources": [
   {
    "title": {
@@ -1979,5 +1979,54 @@
    },
    "source": 2
   }
- ]
+ ],
+ "portals": {
+  "AE": "https://smartservices.icp.gov.ae",
+  "AL": "https://e-albania.al",
+  "AM": "https://evisa.mfa.am",
+  "AO": "https://www.smevisa.gov.ao",
+  "AU": "https://immi.homeaffairs.gov.au",
+  "AZ": "https://evisa.gov.az",
+  "BH": "https://www.evisa.gov.bh",
+  "BT": "https://visit.doi.gov.bt",
+  "CA": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta.html",
+  "CN": "https://cova.mfa.gov.cn",
+  "CO": "https://www.cancilleria.gov.co/tramites_servicios/visa",
+  "DJ": "https://www.evisa.gouv.dj",
+  "EG": "https://visa2egypt.gov.eg",
+  "ET": "https://www.evisa.gov.et",
+  "GA": "https://evisa.dgdi.ga",
+  "GB": "https://www.gov.uk/eta",
+  "GE": "https://www.evisa.gov.ge",
+  "HK": "https://www.immd.gov.hk",
+  "ID": "https://evisa.imigrasi.go.id",
+  "IN": "https://indianvisaonline.gov.in/evisa",
+  "JP": "https://www.evisa.mofa.go.jp",
+  "KE": "https://www.etakenya.go.ke",
+  "KG": "https://www.evisa.e-gov.kg",
+  "KZ": "https://www.vmp.gov.kz",
+  "MD": "https://www.evisa.gov.md",
+  "MM": "https://evisa.moip.gov.mm",
+  "MW": "https://www.evisa.gov.mw",
+  "MY": "https://malaysiavisa.imi.gov.my",
+  "NG": "https://portal.immigration.gov.ng",
+  "NZ": "https://www.immigration.govt.nz/new-zealand-visas/visas/visa/nzeta",
+  "OM": "https://evisa.rop.gov.om",
+  "PK": "https://visa.nadra.gov.pk",
+  "QA": "https://www.hayya.qa",
+  "RU": "https://evisa.kdmid.ru",
+  "RW": "https://irembo.gov.rw",
+  "SG": "https://www.ica.gov.sg",
+  "TG": "https://voyage.gouv.tg",
+  "TH": "https://www.thaievisa.go.th",
+  "TR": "https://www.evisa.gov.tr",
+  "TW": "https://visawebapp.boca.gov.tw",
+  "TZ": "https://visa.immigration.go.tz",
+  "UG": "https://visas.immigration.go.ug",
+  "US": "https://esta.cbp.dhs.gov",
+  "UZ": "https://e-visa.gov.uz",
+  "VN": "https://evisa.gov.vn",
+  "ZM": "https://eservices.zambiaimmigration.gov.zm",
+  "ZW": "https://www.evisa.gov.zw"
+ }
 }

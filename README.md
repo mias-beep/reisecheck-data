@@ -10,3 +10,8 @@ Die App lädt `corrections.json` beim Start und nutzt die neueste Fassung, ohne 
 - `entries`: eine Zeile je Kombination aus Pass (`passport`) und Reiseziel (`destination`) als ISO-Ländercode.
   `requirement` ist eine Zahl (visafreie Tage) oder `visa free`, `visa on arrival`, `e-visa`, `eta`, `visa required`, `no admission`.
   Optional: `note` mit `de` und `en`, `source` = Index in `sources`.
+
+## Offizielle Portale
+
+`portals` ordnet einem Reiseland (ISO-Code) die Adresse seines **offiziellen** E-Visum- bzw. ETA-Portals zu.
+Nur staatliche Adressen eintragen (z. B. `.gov.xx`, `.go.xx`, `.gouv.xx`, Außenministerium) – keine Vermittlerseiten.
